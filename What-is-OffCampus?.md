@@ -1,1 +1,0 @@
-What the purpose of the product is, what kind of user would want it, and what it’s functionality is.
