@@ -1,0 +1,1 @@
+Inlude at least one screenshot and also a diagram of the architecture
